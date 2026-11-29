@@ -281,7 +281,7 @@
             "id": 56905466,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-08T01:46:35Z",
+            "last_commit": "2026-11-28T18:30:02Z",
             "open_issues": 1,
             "owner": "leonarduk",
             "repo": "unison",
@@ -416,7 +416,7 @@
                 "open_issues": 153,
                 "owner": "rapidsai",
                 "repo": "cugraph",
-                "stars": 2263,
+                "stars": 2264,
                 "topics": [
                   "complex-networks",
                   "cuda",
@@ -513,7 +513,7 @@
                 "id": 3003488,
                 "language": "JavaScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-25T14:37:31Z",
+                "last_commit": "2026-11-29T06:07:43Z",
                 "open_issues": 114,
                 "owner": "anvaka",
                 "repo": "VivaGraphJS",
@@ -680,7 +680,7 @@
                     "open_issues": 23,
                     "owner": "d3",
                     "repo": "d3-force",
-                    "stars": 2015,
+                    "stars": 2016,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T12:05:05.821Z"
@@ -1131,8 +1131,8 @@
                 "id": 36759907,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-28T07:45:43Z",
-                "open_issues": 405,
+                "last_commit": "2026-11-29T04:12:28Z",
+                "open_issues": 406,
                 "owner": "graphistry",
                 "repo": "pygraphistry",
                 "stars": 2584,
@@ -1219,7 +1219,7 @@
                 "open_issues": 153,
                 "owner": "rapidsai",
                 "repo": "cugraph",
-                "stars": 2263,
+                "stars": 2264,
                 "topics": [
                   "complex-networks",
                   "cuda",
@@ -1251,7 +1251,7 @@
                 "open_issues": 133,
                 "owner": "Qiskit",
                 "repo": "rustworkx",
-                "stars": 1789,
+                "stars": 1790,
                 "topics": [
                   "dag",
                   "graph",
@@ -2156,7 +2156,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T08:20:15.345Z",
+    "last_updated": "2026-11-29T07:52:30.747Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome network analysis resources.",
